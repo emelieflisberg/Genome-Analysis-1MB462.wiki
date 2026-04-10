@@ -38,7 +38,9 @@ The assembly will be structurally and functionally annotated using BREAKER3 and 
 
 ** Differential expression analysis
 
+Star will be used to compare the assembled genome with the RNA seq reads, and featureCounts/htseq will be used to count the number of reads mapping to different genes to quantify expression levels.
 
+The differential expression analysis will be run with DESeq2.
 
 * Timeframe
 
@@ -53,10 +55,12 @@ The assembly will be structurally and functionally annotated using BREAKER3 and 
 ||Polished Assembly|Assembly Evaluation||Assesses genome assembly completeness|BUSCO||
 ||Polished Assembly|Assembly Evaluation||Evaluates quality of assembly|QUAST|~15 min ( core)|
 ||Genome Assembly|DNA Assembly||Detect repeats and low complexity regions|RepeatMasker|~12 h (2 cores)|
-||Genome Assembly|Annotation||Structural annotation of genome|Braker3||
+||Genome Assembly|Annotation||Structural annotation of genome|Breaker3||
 |||Annotation||Functional annotation of genome|EggNOGmapper||
 |||Read counting|||HTSeq/featureCounts||
 |||Differential Expression|||Deseq2||
+|||Polish wiki|||||
+||26/5|Project presentation|||||
 
 
 * Data management plan
