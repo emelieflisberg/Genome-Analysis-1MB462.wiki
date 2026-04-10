@@ -14,8 +14,6 @@ The plant material sample of the study organism N. japonicum was collected as wi
 
 * Analysis and softwares
 
-** Workflow
-
 ** Preprocessing
 
 This project will use the FastQC software to quality check the sequencing reads, and trimming and removal of adaptors and low quality base-calls from the reads will be done using Trimmomatic.
@@ -49,17 +47,18 @@ The differential expression analysis will be run with DESeq2.
 |10/4|15/4|Reads Quality Control|Illumina|Check quality of short reads|FastQC|~30 min|
 |10/4|15/4|Reads Preprocessing|Illumina|Trim and remove adaptors and low quality base-calls|Trimmomatic|~2 h (1 core)|
 |10/4|15/4|Reads Quality Control|Illumina|Check quality of short reads|FastQC|~30 min|
-|15/4||DNA Assembly|Nanopore|Assemble long read contigs|Flye|~60 h (1 cores)|
-||Long-reads assembly|Mapping||Map short reads against long read assembly|BWA|~2 h (2 cores)|
-||Illumina|DNA assembly|Illumina|Polish long read assembly|Pilon|~25 h (2 cores, including read mapping)|
-||Polished Assembly|Assembly Evaluation||Assesses genome assembly completeness|BUSCO||
-||Polished Assembly|Assembly Evaluation||Evaluates quality of assembly|QUAST|~15 min ( core)|
-||Genome Assembly|DNA Assembly||Detect repeats and low complexity regions|RepeatMasker|~12 h (2 cores)|
-||Genome Assembly|Annotation||Structural annotation of genome|Breaker3||
+|10/4|15/4|DNA Assembly|Nanopore|Assemble long read contigs|Flye|~60 h (1 cores)|
+|15/4|16/4|Mapping|Long-reads assembly|Map short reads against long read assembly|BWA|~2 h (2 cores)|
+|15/4|20/4|DNA assembly|Illumina|Polish long read assembly|Pilon|~25 h (2 cores, including read mapping)|
+|||Assembly Evaluation|Polished Assembly|Assesses genome assembly completeness|BUSCO||
+|||Assembly Evaluation|Polished Assembly|Evaluates quality of assembly|QUAST|~15 min ( core)|
+|||DNA Assembly|Genome Assembly|Detect repeats and low complexity regions|RepeatMasker|~12 h (2 cores)|
+|||Annotation|Genome Assembly|Structural annotation of genome|Breaker3||
 |||Annotation||Functional annotation of genome|EggNOGmapper||
+|||Mapping|||STAR||
 |||Read counting|||HTSeq/featureCounts||
 |||Differential Expression|||Deseq2||
-|||Polish wiki|||||
+||22/5|Update and polish wiki|||||
 ||26/5|Project presentation|||||
 
 
