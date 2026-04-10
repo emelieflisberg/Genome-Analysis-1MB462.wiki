@@ -51,6 +51,7 @@ Structural and functional annotation.
 |||Assembly Evaluation|||BUSCO||
 |||Assembly Evaluation|||QUAST||
 |||DNA Assembly||Detect repeats and low complexity regions|RepeatMasker||
+|||Annotation|||Braker2||
 
 
 Data management plan
