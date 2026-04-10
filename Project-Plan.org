@@ -1,10 +1,10 @@
 * Introduction
 
-This project will replicate some of the bioinformatics analyses presented in the paper Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses by Zhou et al (2023). The aim is to assemble a chromosome of the Niphotrichum japonicum genome to determine the genomic characteristics of its heat stress resilience.
+This project will replicate some of the bioinformatics analyses presented in the paper Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses by Zhou et al (2023). The aim is to assemble chromosome 3 of the Niphotrichum japonicum genome to determine the genomic characteristics of its heat stress resilience.
 
 ** Goals
 
-+ Assemble a chromosome of the Niphotrichum japonicum genome
++ Assemble chromosome 3 of the Niphotrichum japonicum genome
 + Annotate the assembled chromosome
 + Perform a differential expression analysis
 
@@ -22,7 +22,7 @@ This project will use the FastQC software to quality check the sequencing reads,
 
 ** Genome assembly
 
-The chromosome will be assembled using a The Nanopore long read sequencing data and the Illumina short read sequencing data. To produce the overall structure of the genome, the long read assembly will be created with Fly/Hifiasm. The long read assembly will be polished with Illumina short reads by first using the BWA software to map the short reads against the long read assembly , and then using the Pilon software to identify and correct inconsistencies between the input short-reads and the mapped long-reads. 
+The chromosome will be assembled using a The Nanopore long read sequencing data and the Illumina short read sequencing data. To produce the overall structure of the genome, the long read assembly will be created with Fly. The long read assembly will be polished with Illumina short reads by first using the BWA software to map the short reads against the long read assembly , and then using the Pilon software to identify and correct inconsistencies between the input short-reads and the mapped long-reads. 
 
 ** Evaluation
 
@@ -45,9 +45,9 @@ Structural and functional annotation.
 |||Reads Quality Control|Illumina|Check quality of short reads|FastQC|~10 min|
 |||Reads Preprocessing|Illumina|Trim and remove adaptors and low quality base-calls|Trimmomatic|~50 min per file (1 core)|
 |||Reads Quality Control|Illumina|Check quality of short reads|FastQC|~10 min|
-|||DNA Assembly|Nanopore|Assemble long read contigs|Flye/Hifiasm||
-|||Mapping||Map short reads against long read assembly|BWA||
-|||DNA assembly|Illumina|Polish long read assembly|Pilon||
+|||DNA Assembly|Nanopore|Assemble long read contigs|Flye|5 h (16 cores)|
+|||Mapping||Map short reads against long read assembly|BWA|~1 h (2 cores)|
+|||DNA assembly|Illumina|Polish long read assembly|Pilon|~12 h (2 cores, including read mapping)|
 |||Assembly Evaluation|||BUSCO||
 |||Assembly Evaluation|||QUAST||
 |||DNA Assembly||Detect repeats and low complexity regions|RepeatMasker||
