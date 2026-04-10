@@ -36,7 +36,7 @@ The assembly will be evaluated using the softwares BUSCO and QUAST, which based 
 
 ## Annotation
 
-The assembly will be structurally and functionally annotated using BREAKER3 and EggNOGmapper respectively.
+The assembly will be structurally and functionally annotated using BRAKER3 and EggNOGmapper respectively.
 
 ## Read counting
 
@@ -61,17 +61,17 @@ The differential expression analysis will be performed using DESeq2, an R packag
 |24/4|28/4|Mapping|RNA-seq|Map RNA-seq against genome assembly|STAR|~1 h (8 cores)|
 |24/4|28/4|Assembly Evaluation|Polished Assembly|Assesses genome assembly completeness|BUSCO|NA|
 |24/4|28/4|Assembly Evaluation|Polished Assembly|Evaluates quality of assembly|QUAST|~15 min (1 core)|
-|28/4|5/5|Annotation|Genome Assembly|Structural annotation of genome|Breaker3|~32 h (1 core)|
+|28/4|5/5|Annotation|Genome Assembly|Structural annotation of genome|Braker3|~32 h (1 core)|
 |5/5|8/5|Annotation|Genome Assembly|Functional annotation of genome|EggNOGmapper|~22 h (1 core)|
 |8/5|13/5|Differential Expression|RNA-seq map|Quantify expression levels|featureCounts|~18 h per 6 RNA samples (1 core)|
-|13/5|19/5|Differential Expression|Quantified expression levels|Differential expression analysis|Deseq2|~10 min|
+|13/5|19/5|Differential Expression|Quantified expression levels|Differential expression analysis|DESeq2|~10 min|
 |19/5|22/5|Update and polish wiki|NA|NA|NA|NA|
 |26/5|26/5|Project presentation|NA|NA|NA|NA|
 
 
 # Data Management Plan
 
-The working directory will contain three folders: Data, Code and Analysis. The Data folder will contain both raw data and data produced during analyses. The Code folder will store all scripts used. The Analysis folder will contain 
+The working directory will contain three folders: Data, Code and Analysis. The Data folder will contain both raw data and data produced during analyses. The Code folder will store all scripts used. The Analysis folder will contain the different analyses.
 
 Files will have descriptive file names. Each folder will contain a README file describing the contents of the folder.
 
