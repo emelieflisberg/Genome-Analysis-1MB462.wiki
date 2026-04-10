@@ -18,10 +18,10 @@ This project will use the FastQC software to quality check the sequencing reads,
 
 |Start Date|Deadline|Process/Analysis|Type|Purpose|Software|Running Time|
 |7/4|10/4|Project plan||NA|NA|NA|
-|10/4|15/4|Reads Quality Control|Illumina|Check quality of short reads|FastQC|~10 min|
-|10/4|15/4|Reads Preprocessing|Illumina|Trim and remove adaptors|Trimmomatic|~50 min per file (1 core)|
-|10/4|15/4|Reads Quality Control|Illumina|Check quality of short reads|FastQC|~10 min|
-|15/4||DNA Assembly|Nanopore|Assemble long read contigs|||
+|||Reads Quality Control|Illumina|Check quality of short reads|FastQC|~10 min|
+|||Reads Preprocessing|Illumina|Trim and remove adaptors|Trimmomatic|~50 min per file (1 core)|
+|||Reads Quality Control|Illumina|Check quality of short reads|FastQC|~10 min|
+|||DNA Assembly|Nanopore|Assemble long read contigs|||
 |||DNA assembly|Illumina||||
 |||DNA assembly|||||
 |||Assembly Evaluation|||||
