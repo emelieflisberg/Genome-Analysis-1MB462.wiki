@@ -30,6 +30,8 @@ The assembly will be evaluated using the softwares BUSCO and QUAST, which based 
 
 ** Assembly Masking
 
+The software RepeatMasker will be used to detect repeats and low complexity regions by screening the assembly
+
 ** Annotation
 
 Structural and functional annotation.
@@ -46,7 +48,9 @@ Structural and functional annotation.
 |||DNA Assembly|Nanopore|Assemble long read contigs|Flye/Hifiasm||
 |||Mapping||Map short reads against long read assembly|BWA||
 |||DNA assembly|Illumina|Polish long read assembly|Pilon||
-|||Assembly Evaluation|||||
+|||Assembly Evaluation|||BUSCO||
+|||Assembly Evaluation|||QUAST||
+|||DNA Assembly||Detect repeats and low complexity regions|RepeatMasker||
 
 
 Data management plan
