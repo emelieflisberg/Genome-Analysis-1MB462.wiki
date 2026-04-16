@@ -10,7 +10,7 @@ This project will replicate some of the bioinformatics analyses presented in the
 
 #   Type of sample and data
 
-The plant material sample of the study organism _N. japonicum_ was collected as wild gametophyte tissue, from which DNA and RNA was extracted after heat stress treatments. This project will use Nanopore long read sequencing data, Illumina short read sequencing data, and RNA-seq data.
+The plant material sample of the study organism _N. japonicum_ was collected as wild gametophyte tissue, from which DNA and RNA was extracted after heat stress treatments. This project will use Nanopore long read sequencing data, Illumina short read paired end sequencing data, and RNA-seq data.
 
 #   Analysis and softwares
 
