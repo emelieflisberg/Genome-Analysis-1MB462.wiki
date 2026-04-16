@@ -1,1 +1,9 @@
-## FastQC
+# FastQC
+
+# Trimmomatic
+
+# Flye
+
+# BWA
+
+# Pilon
