@@ -14,17 +14,51 @@ The raw dataset contained approximately 21.0 million sequences of lengths varyin
 
 |Pre trimming |Post trimming|
 |-------------|-------------|
-|<img width="372" height="206" alt="Skärmavbild 2026-05-19 kl  09 28 19" src="https://github.com/user-attachments/assets/05a1927a-6a82-4d2d-80a7-ef69f1fae7de" />||
-|||
-|||
+|<img width="372" height="206" alt="Skärmavbild 2026-05-19 kl  09 28 19" src="https://github.com/user-attachments/assets/05a1927a-6a82-4d2d-80a7-ef69f1fae7de" />|<img width="451" height="198" alt="Skärmavbild 2026-05-19 kl  09 29 32" src="https://github.com/user-attachments/assets/36881d96-600f-466f-a1f4-066fa86e2bb3" />
+|
+|<img width="438" height="323" alt="Skärmavbild 2026-05-19 kl  09 29 59" src="https://github.com/user-attachments/assets/4b840b56-4188-4aef-a03d-f6292f76f26f" />|<img width="447" height="325" alt="Skärmavbild 2026-05-19 kl  09 30 24" src="https://github.com/user-attachments/assets/58b7be3f-8aaa-4866-83c3-e22d083d4702" />|
+|<img width="434" height="331" alt="Skärmavbild 2026-05-19 kl  09 31 28" src="https://github.com/user-attachments/assets/0d198bd4-57b0-4b13-ad42-b04e0bedd631" />
+|<img width="431" height="325" alt="Skärmavbild 2026-05-19 kl  09 31 52" src="https://github.com/user-attachments/assets/337c3c4d-66cc-4c85-aaf0-417b189671bc" />
+|
+|<img width="441" height="326" alt="Skärmavbild 2026-05-19 kl  09 32 29" src="https://github.com/user-attachments/assets/a8414639-ca64-4077-9ff4-7660d5a8acce" />|
+<img width="437" height="326" alt="Skärmavbild 2026-05-19 kl  09 32 54" src="https://github.com/user-attachments/assets/8c57d2b9-a84c-4e9b-be59-663e61857668" />
+|
+|
+<img width="437" height="327" alt="Skärmavbild 2026-05-19 kl  09 33 13" src="https://github.com/user-attachments/assets/63df11d6-fa69-4e82-a172-f03d08fb019e" />
+|
+<img width="426" height="328" alt="Skärmavbild 2026-05-19 kl  09 33 35" src="https://github.com/user-attachments/assets/5fcfd561-0f20-45b2-ba58-4fd2984ce69a" />
+|
 
+### Quality control of reverse Illumina short read
 
-|||
-|||
-|||
+|Pre trimming |Post trimming|
+|-------------|-------------|
+|
+<img width="373" height="196" alt="Skärmavbild 2026-05-19 kl  09 34 36" src="https://github.com/user-attachments/assets/4fef33ad-9a8b-4bed-a9e3-841a54b43f62" />
+|
+<img width="449" height="192" alt="Skärmavbild 2026-05-19 kl  09 35 10" src="https://github.com/user-attachments/assets/463c3591-94c0-43b6-a278-dec8ba3a014a" />
+|
+|
+<img width="429" height="325" alt="Skärmavbild 2026-05-19 kl  09 34 52" src="https://github.com/user-attachments/assets/ee8c2e8a-a6a1-4c3c-9f64-93a6806a4b8b" />
+|
+<img width="436" height="326" alt="Skärmavbild 2026-05-19 kl  09 35 22" src="https://github.com/user-attachments/assets/160f6c9a-9721-4c69-8256-19cc6b4c8303" />
+|
+|
+<img width="436" height="329" alt="Skärmavbild 2026-05-19 kl  09 36 31" src="https://github.com/user-attachments/assets/e02c5a0e-37c1-45ad-b929-f0adb7a49f47" />
+|
+<img width="442" height="335" alt="Skärmavbild 2026-05-19 kl  09 35 48" src="https://github.com/user-attachments/assets/edfef10b-73f2-4ae8-ba3a-e763a565eee1" />
+|
+|
+<img width="449" height="331" alt="Skärmavbild 2026-05-19 kl  09 36 46" src="https://github.com/user-attachments/assets/40487895-f638-4bf0-853c-25f0cc824ab5" />
+|
+<img width="460" height="335" alt="Skärmavbild 2026-05-19 kl  09 35 59" src="https://github.com/user-attachments/assets/f5b80b5d-8342-46e0-bf2d-149d0084a435" />
+|
+|
+<img width="436" height="344" alt="Skärmavbild 2026-05-19 kl  09 36 57" src="https://github.com/user-attachments/assets/7bb147f9-db31-496a-a74e-7da4ebf18423" />
+|
+<img width="430" height="331" alt="Skärmavbild 2026-05-19 kl  09 36 10" src="https://github.com/user-attachments/assets/8036456d-2a45-46cc-9436-d8065e5af23a" />
+|
 
-
-Nothing looks amiss in the report.
 
 ## Trimmomatic
 
