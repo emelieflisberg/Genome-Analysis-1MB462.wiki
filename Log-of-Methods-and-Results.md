@@ -53,7 +53,7 @@ The reports of the raw and trimmed reverse short reads were similar to those of 
 
 The chromosome 3 was assembled using the Nanopore long read sequencing data, and the trimmed Illumina paired end forward and reverse sequencing data.
 
-## 2.1 DNA assembly
+## 2.1 Long read assembly
 
 ### 2.1.1 Flye
 
@@ -63,38 +63,50 @@ The software Bandage was used to visualise the assembly graph, which can be seen
 
 <img width="499" height="404" alt="Skärmavbild 2026-05-19 kl  10 23 52" src="https://github.com/user-attachments/assets/b59972d8-2c68-4a33-a051-2894259c5adb" />
 
-### 2.1.2 BWA
+## 2.2 Polishing of assembly
+
+### 2.2.1 BWA
 
 The trimmed paired-end short reads were mapped against the long read assembly using the software BWA-MEM2. The SAM output file was sorted and converted into .bam format with SAMtools, generating one output file containing alignments, and one BAM index file (.bai).
 
-### 2.1.3 Pilon
+### 2.2.2 Pilon
 
+The long read assembly was polished by using the software Pilon and the BWA alignment to identify and correct inconsistencies between the mapped Illumina short reads and the long read assembly.
 
+According to the output file, the paired-end short-read fragments had a mean coverage of 302x across the assembly, and the mean total read depth across nucleotide positions was also 302x. This indicates strong support from the Illumina reads, increasing confidence in the polishing.
 
-### 2.1.4 RepeatMasker
+## 2.3 Assembly evaluation
 
-## 2.2 Assembly evaluation
+### 2.3.1 Quast
 
-### 2.2.1 Quast
+The software Quast was used to evaluate the quality of the polished assembly of chromosome 3. 
 
-Quast was used to evaluate the quality of the assembly. The assembly contains 43 contigs, is of length 16 906 993, with 41.90 % GC content, and N50 is approximately 2.7 million.
+The complete assembly was of length 16,906,993, consisting of 43 contigs, where the largest was 5,064,073 base pairs long. The value of N50 was 2,078,041, implying that all contigs longer than 2 million base pairs make up at least half of the assembled sequence. The value of L50 was 3, indicating that half of the assembly length was contained within three contigs. The GC content was 41.90%.
+   
+### 2.3.2 BUSCO
 
-### 2.2.2 BUSCO
-
-
-
-## 2.3 RNA mapping
-
-
-### 2.3.1 Hisat2
+To asses the completeness of the genome assembly, the software BUSCO, which evaluates based on evolutionary conserved genes was used.
 
 # 3 Annotation
+
+### 2.2.3 RepeatMasker
+
+The software RepeatMasker was used to detect and mask repeats and low complexity regions by screening the assembly.
+
+
+## 3.1 Trimmomatic and FastQC
+
+RNA mapping
+
+## 3.2 Hisat2
+
+# 4 
 
 ## Braker3
 
 ## EggNOGmapper
 
-# 4 Differential expression
+# 5 Differential expression
 
 ## featureCounts
 
