@@ -1,20 +1,22 @@
 This log displays what steps and analyses have been performed, and the results produced.
 
-# 1 Preprocessing of Illumina short reads
+# 1 Preprocessing 
+
+## 1.1 Illumina short reads
 
 The Illumina short reads were paired end, allowing higher accuracy and of alignment and genome assembly.
 
-## 1.1 Trimmomatic
+### 1.1.1 Trimmomatic
 
 The software Trimmomatic was run on the Illumina short reads to trim and remove adaptors and low quality base-calls. Both paired and unpaired reads were produced by the softwares, but only the paired reads will be used moving forward. 
 
 Bases at the start and at the end of the read were trimmed if their quality score was below 20. If the average quality dropped below 15 in a sliding window of size 4 was, the read was trimmed from that point onward. Lastly, all reads shorter than 50 basepairs were discarded
 
-## 1.2 FastQC
+### 1.1.2 FastQC
 
 The software FastQC was used to quality control the Illumina short reads both before and after the trimming and removal of adaptors and low quality base-calls.  
 
-### 1.2.1 Quality control of forward Illumina short read
+#### 1.1.2.1 Quality control of forward Illumina short read
 
 An overview and comparison of the reports of the raw and trimmed forward reads can be seen in the following images. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
 
@@ -35,7 +37,7 @@ Furthermore, the report of the raw reads warned about the following:
 
 These warnings remained in the post trim report.
 
-### 1.2.2 Quality control of reverse Illumina short read
+#### 1.1.2.2 Quality control of reverse Illumina short read
 
 An overview and comparison of the reports of the raw and trimmed reverse reads can be seen in the following images. Similar to the raw forward reads, the raw reverse reads indicated a high quality dataset, but the reverse reads were still trimmed, for the same reason as mentioned earlier.
 
