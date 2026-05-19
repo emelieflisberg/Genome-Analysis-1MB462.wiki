@@ -1,4 +1,4 @@
-This log displays what steps and analyses have been performed, and the results produced.
+This page displays what steps and analyses have been performed, and the results produced.
 
 # 1 Preprocessing 
 
