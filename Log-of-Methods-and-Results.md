@@ -8,17 +8,15 @@ The Illumina short reads were paired end, allowing higher accuracy and of alignm
 
 The software Trimmomatic was run on the Illumina short reads to trim and remove adaptors and low quality base-calls. Both paired and unpaired reads were produced by the softwares, but only the paired reads will be used moving forward. 
 
-Bases at the start and at the end of the read were trimmed if their quality score was below 20. If the average quality dropped below 15 in a sliding window of size 4 was, the read was trimmed from that point onward. Lastly, all reads shorter than 50 bp were discarded
-
-As mentioned in section [FastQC](##fastqc), approximately half a million sequences were dropped, mainly short (30 to 50 basepairs) reads.
+Bases at the start and at the end of the read were trimmed if their quality score was below 20. If the average quality dropped below 15 in a sliding window of size 4 was, the read was trimmed from that point onward. Lastly, all reads shorter than 50 basepairs were discarded
 
 ## FastQC
 
-The software FastQC was used to quality control the Illumina short reads both before and after the trimming and removal of adaptors and low quality base-calls. 
-
-The raw dataset contained approximately 21.0 million sequences of lengths varying from 30 to 150 base pairs, and with 41 % GC content. The post-trim dataset consisted of approximately 20.6 million reads with lengths between 50 and 150 base pairs, and the GC content remained the same at 41%. 
+The software FastQC was used to quality control the Illumina short reads both before and after the trimming and removal of adaptors and low quality base-calls.  
 
 ### Quality control of forward Illumina short read
+
+An overview and comparison of the reports of the raw and trimmed forward reads can be seen in the following images. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
 
 |Pre trimming |Post trimming|
 |-------------|-------------|
@@ -28,7 +26,18 @@ The raw dataset contained approximately 21.0 million sequences of lengths varyin
 |<img width="441" height="326" alt="Skärmavbild 2026-05-19 kl  09 32 29" src="https://github.com/user-attachments/assets/a8414639-ca64-4077-9ff4-7660d5a8acce" />|<img width="437" height="326" alt="Skärmavbild 2026-05-19 kl  09 32 54" src="https://github.com/user-attachments/assets/8c57d2b9-a84c-4e9b-be59-663e61857668" />|
 |<img width="437" height="327" alt="Skärmavbild 2026-05-19 kl  09 33 13" src="https://github.com/user-attachments/assets/63df11d6-fa69-4e82-a172-f03d08fb019e" />|<img width="426" height="328" alt="Skärmavbild 2026-05-19 kl  09 33 35" src="https://github.com/user-attachments/assets/5fcfd561-0f20-45b2-ba58-4fd2984ce69a" />|
 
+The raw dataset contained 20,979,851 sequences of lengths varying from 30 to 150 base pairs, and with 41 % GC content. The trimmed dataset consisted of 20,554,853 reads with lengths between 50 and 150 base pairs, meaning a total of approximately half a million reads were removed, mainly reads shorter than 50 basepairs. The post-trim GC content remained the same at 41 %.
+
+Furthermore, the report of the raw reads warned about the following: 
+- An imbalance in the nucleotide composition by more than 10%, but less than 20%.
+- An uneven distribution of sequence lengths, where most sequences were longer than 140 base pairs.
+- Presence of sequence duplications of more than 20%.
+
+These warnings remained in the post trim report.
+
 ### Quality control of reverse Illumina short read
+
+An overview and comparison of the reports of the raw and trimmed reverse reads can be seen in the following images. Similar to the raw forward reads, the raw reverse reads indicated a high quality dataset, but the reverse reads were still trimmed, for the same reason as mentioned earlier.
 
 |Pre trimming |Post trimming|
 |-------------|-------------|
@@ -37,6 +46,8 @@ The raw dataset contained approximately 21.0 million sequences of lengths varyin
 |<img width="436" height="329" alt="Skärmavbild 2026-05-19 kl  09 36 31" src="https://github.com/user-attachments/assets/e02c5a0e-37c1-45ad-b929-f0adb7a49f47" />|<img width="442" height="335" alt="Skärmavbild 2026-05-19 kl  09 35 48" src="https://github.com/user-attachments/assets/edfef10b-73f2-4ae8-ba3a-e763a565eee1" />|
 |<img width="449" height="331" alt="Skärmavbild 2026-05-19 kl  09 36 46" src="https://github.com/user-attachments/assets/40487895-f638-4bf0-853c-25f0cc824ab5" />|<img width="460" height="335" alt="Skärmavbild 2026-05-19 kl  09 35 59" src="https://github.com/user-attachments/assets/f5b80b5d-8342-46e0-bf2d-149d0084a435" />|
 |<img width="436" height="344" alt="Skärmavbild 2026-05-19 kl  09 36 57" src="https://github.com/user-attachments/assets/7bb147f9-db31-496a-a74e-7da4ebf18423" />|<img width="430" height="331" alt="Skärmavbild 2026-05-19 kl  09 36 10" src="https://github.com/user-attachments/assets/8036456d-2a45-46cc-9436-d8065e5af23a" />|
+
+The reports of the raw and trimmed reverse short reads were similar to those of the forwards short reads, with exactly the same number of sequences, length of sequences, and GC content. The same warnings were also flagged.
 
 # Assembling chromosome 3
 
