@@ -24,8 +24,7 @@ The raw dataset contained approximately 21.0 million sequences of lengths varyin
 
 |Pre trimming |Post trimming|
 |-------------|-------------|
-|
-<img width="373" height="196" alt="Skärmavbild 2026-05-19 kl  09 34 36" src="https://github.com/user-attachments/assets/4fef33ad-9a8b-4bed-a9e3-841a54b43f62" />|<img width="449" height="192" alt="Skärmavbild 2026-05-19 kl  09 35 10" src="https://github.com/user-attachments/assets/463c3591-94c0-43b6-a278-dec8ba3a014a" />|
+|<img width="373" height="196" alt="Skärmavbild 2026-05-19 kl  09 34 36" src="https://github.com/user-attachments/assets/4fef33ad-9a8b-4bed-a9e3-841a54b43f62" />|<img width="449" height="192" alt="Skärmavbild 2026-05-19 kl  09 35 10" src="https://github.com/user-attachments/assets/463c3591-94c0-43b6-a278-dec8ba3a014a" />|
 |<img width="429" height="325" alt="Skärmavbild 2026-05-19 kl  09 34 52" src="https://github.com/user-attachments/assets/ee8c2e8a-a6a1-4c3c-9f64-93a6806a4b8b" />|<img width="436" height="326" alt="Skärmavbild 2026-05-19 kl  09 35 22" src="https://github.com/user-attachments/assets/160f6c9a-9721-4c69-8256-19cc6b4c8303" />|
 |<img width="436" height="329" alt="Skärmavbild 2026-05-19 kl  09 36 31" src="https://github.com/user-attachments/assets/e02c5a0e-37c1-45ad-b929-f0adb7a49f47" />|<img width="442" height="335" alt="Skärmavbild 2026-05-19 kl  09 35 48" src="https://github.com/user-attachments/assets/edfef10b-73f2-4ae8-ba3a-e763a565eee1" />|
 |<img width="449" height="331" alt="Skärmavbild 2026-05-19 kl  09 36 46" src="https://github.com/user-attachments/assets/40487895-f638-4bf0-853c-25f0cc824ab5" />|<img width="460" height="335" alt="Skärmavbild 2026-05-19 kl  09 35 59" src="https://github.com/user-attachments/assets/f5b80b5d-8342-46e0-bf2d-149d0084a435" />|
