@@ -4,6 +4,14 @@ This log displays what steps and analyses have been performed, and the results p
 
 The Illumina short reads were paired end, allowing higher accuracy and of alignment and genome assembly.
 
+## Trimmomatic
+
+The software Trimmomatic was run on the Illumina short reads to trim and remove adaptors and low quality base-calls. Both paired and unpaired reads were produced by the softwares, but only the paired reads will be used moving forward. 
+
+Bases at the start and at the end of the read were trimmed if their quality score was below 20. If the average quality dropped below 15 in a sliding window of size 4 was, the read was trimmed from that point onward. Lastly, all reads shorter than 50 bp were discarded
+
+As mentioned in section [FastQC](##fastqc), approximately half a million sequences were dropped, mainly short (30 to 50 basepairs) reads.
+
 ## FastQC
 
 The software FastQC was used to quality control the Illumina short reads both before and after the trimming and removal of adaptors and low quality base-calls. 
@@ -30,22 +38,42 @@ The raw dataset contained approximately 21.0 million sequences of lengths varyin
 |<img width="449" height="331" alt="Skärmavbild 2026-05-19 kl  09 36 46" src="https://github.com/user-attachments/assets/40487895-f638-4bf0-853c-25f0cc824ab5" />|<img width="460" height="335" alt="Skärmavbild 2026-05-19 kl  09 35 59" src="https://github.com/user-attachments/assets/f5b80b5d-8342-46e0-bf2d-149d0084a435" />|
 |<img width="436" height="344" alt="Skärmavbild 2026-05-19 kl  09 36 57" src="https://github.com/user-attachments/assets/7bb147f9-db31-496a-a74e-7da4ebf18423" />|<img width="430" height="331" alt="Skärmavbild 2026-05-19 kl  09 36 10" src="https://github.com/user-attachments/assets/8036456d-2a45-46cc-9436-d8065e5af23a" />|
 
-## Trimmomatic
-
-The software Trimmomatic was run on the Illumina short reads to trim and remove adaptors and low quality base-calls. Both paired and unpaired reads were produced by the softwares, but only the paired reads will be used moving forward. 
-
-As mentioned in section [FastQC](##fastqc), approximately half a million sequences were dropped, mainly short (30 to 50 basepairs) reads.
-
 # Assembling chromosome 3
 
-## Flye
+## Long read assembly
 
-The Nanopore long read sequences were assembled using the software Flye. The assembly contains 43 contigs, is of size 17MB, and N50 is approximately 2.7 million.
+### Flye
 
-## BWA
+The Nanopore long read sequences were assembled using the software Flye. The software Bandage was used to visualise the assembly graph. As expected, the structure was mostly linear. There was also a larger loop and a few smaller loops and branches, which likely corresponds to repetitive regions that could not be fully resolved by Flye.
+
+<img width="499" height="404" alt="Skärmavbild 2026-05-19 kl  10 23 52" src="https://github.com/user-attachments/assets/b59972d8-2c68-4a33-a051-2894259c5adb" />
+
+### Quast
+
+Quast was used to evaluate the quality of the assembly. The assembly contains 43 contigs, is of length 16 906 993, with 41.90 % GC content, and N50 is approximately 2.7 million.
+
+### BUSCO
+
+## Mapping
+
+### BWA
 
 The trimmed paired-end short reads were mapped against the long read assembly using the software BWA-MEM2. The SAM output file was sorted and converted into .bam format with SAMtools, generating one output file containing alignments, and one BAM index file (.bai).
 
-## Pilon
+### Pilon
 
-## RepeatMasker
+### RepeatMasker
+
+### Hisat2
+
+# Annotation
+
+## Braker3
+
+## EggNOGmapper
+
+# Differential expression
+
+## featureCounts
+
+## DESeq2
