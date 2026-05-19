@@ -51,6 +51,8 @@ An overview and comparison of the reports of the raw and trimmed reverse reads c
 
 The reports of the raw and trimmed reverse short reads were similar to those of the forwards short reads, with exactly the same number of sequences, length of sequences, and GC content. The same warnings were also flagged.
 
+## 1.2 RNA-seq
+
 # 2 Assembling chromosome 3
 
 The chromosome 3 was assembled using the Nanopore long read sequencing data, and the trimmed Illumina paired end forward and reverse sequencing data.
@@ -87,7 +89,20 @@ The complete assembly was of length 16,906,993, consisting of 43 contigs, where 
    
 ### 2.3.2 BUSCO
 
-To asses the completeness of the genome assembly, the software BUSCO, which evaluates based on evolutionary conserved genes was used.
+The software BUSCO was used to asses the completeness of the genome assembly, evaluated based on evolutionary conserved genes. dataset embryophyta_odb10  
+
+A summary of the results is shown in the table below:
+
+|Metric|Value||
+|----|----|----|
+|Complete BUSCOs (C)|152||
+|Complete and single-copy BUSCOs (S) |146||
+|Complete and duplicated BUSCOs (D)|6||
+|Fragmented BUSCOs (F)|7||
+|Missing BUSCOs (M)| 1455 ||
+|Total BUSCO groups searched | 1614 ||
+ 
+
 
 # 3 Annotation
 
@@ -96,7 +111,7 @@ To asses the completeness of the genome assembly, the software BUSCO, which eval
 The software RepeatMasker was used to detect and mask repeats and low complexity regions by screening the assembly.
 
 
-## 3.1 Trimmomatic and FastQC
+## 3.1 prepossessing Trimmomatic and FastQC
 
 RNA mapping
 
