@@ -2,11 +2,27 @@ This log displays what steps and analyses have been performed, and the results p
 
 # Preprocessing of Illumina short reads
 
+The Illumina short reads were paired end, allowing higher accuracy and of alignment and genome assembly.
+
 ## FastQC
 
 The software FastQC was used to quality control the Illumina short reads both before and after the trimming and removal of adaptors and low quality base-calls. 
 
 The raw dataset contained approximately 21.0 million sequences of lengths varying from 30 to 150 base pairs, and with 41 % GC content. The post-trim dataset consisted of approximately 20.6 million reads with lengths between 50 and 150 base pairs, and the GC content remained the same at 41%. 
+
+### Quality control of forward Illumina short read
+
+|Pre trimming |Post trimming|
+|-------------|-------------|
+|<img width="372" height="206" alt="Skärmavbild 2026-05-19 kl  09 28 19" src="https://github.com/user-attachments/assets/05a1927a-6a82-4d2d-80a7-ef69f1fae7de" />||
+|||
+|||
+
+
+|||
+|||
+|||
+
 
 Nothing looks amiss in the report.
 
