@@ -1,20 +1,20 @@
 This log displays what steps and analyses have been performed, and the results produced.
 
-# Preprocessing of Illumina short reads
+# 1 Preprocessing of Illumina short reads
 
 The Illumina short reads were paired end, allowing higher accuracy and of alignment and genome assembly.
 
-## Trimmomatic
+## 1.1 Trimmomatic
 
 The software Trimmomatic was run on the Illumina short reads to trim and remove adaptors and low quality base-calls. Both paired and unpaired reads were produced by the softwares, but only the paired reads will be used moving forward. 
 
 Bases at the start and at the end of the read were trimmed if their quality score was below 20. If the average quality dropped below 15 in a sliding window of size 4 was, the read was trimmed from that point onward. Lastly, all reads shorter than 50 basepairs were discarded
 
-## FastQC
+## 1.2 FastQC
 
 The software FastQC was used to quality control the Illumina short reads both before and after the trimming and removal of adaptors and low quality base-calls.  
 
-### Quality control of forward Illumina short read
+### 1.2.1 Quality control of forward Illumina short read
 
 An overview and comparison of the reports of the raw and trimmed forward reads can be seen in the following images. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
 
@@ -35,7 +35,7 @@ Furthermore, the report of the raw reads warned about the following:
 
 These warnings remained in the post trim report.
 
-### Quality control of reverse Illumina short read
+### 1.2.2 Quality control of reverse Illumina short read
 
 An overview and comparison of the reports of the raw and trimmed reverse reads can be seen in the following images. Similar to the raw forward reads, the raw reverse reads indicated a high quality dataset, but the reverse reads were still trimmed, for the same reason as mentioned earlier.
 
@@ -49,41 +49,41 @@ An overview and comparison of the reports of the raw and trimmed reverse reads c
 
 The reports of the raw and trimmed reverse short reads were similar to those of the forwards short reads, with exactly the same number of sequences, length of sequences, and GC content. The same warnings were also flagged.
 
-# Assembling chromosome 3
+# 2 Assembling chromosome 3
 
-## Long read assembly
+## 2.1 Long read assembly
 
-### Flye
+### 2.1.1 Flye
 
 The Nanopore long read sequences were assembled using the software Flye. The software Bandage was used to visualise the assembly graph. As expected, the structure was mostly linear. There was also a larger loop and a few smaller loops and branches, which likely corresponds to repetitive regions that could not be fully resolved by Flye.
 
 <img width="499" height="404" alt="Skärmavbild 2026-05-19 kl  10 23 52" src="https://github.com/user-attachments/assets/b59972d8-2c68-4a33-a051-2894259c5adb" />
 
-### Quast
+### 2.1.2 Quast
 
 Quast was used to evaluate the quality of the assembly. The assembly contains 43 contigs, is of length 16 906 993, with 41.90 % GC content, and N50 is approximately 2.7 million.
 
-### BUSCO
+### 2.1.3 BUSCO
 
-## Mapping
+## 2.2 Mapping
 
-### BWA
+### 2.2.1 BWA
 
 The trimmed paired-end short reads were mapped against the long read assembly using the software BWA-MEM2. The SAM output file was sorted and converted into .bam format with SAMtools, generating one output file containing alignments, and one BAM index file (.bai).
 
-### Pilon
+### 2.2.2 Pilon
 
-### RepeatMasker
+### 2.2.3 RepeatMasker
 
-### Hisat2
+### 2.2.4 Hisat2
 
-# Annotation
+# 3 Annotation
 
 ## Braker3
 
 ## EggNOGmapper
 
-# Differential expression
+# 4 Differential expression
 
 ## featureCounts
 
