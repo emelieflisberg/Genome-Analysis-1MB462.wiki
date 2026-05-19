@@ -28,7 +28,7 @@ The software RepeatMasker will be used to detect and mask repeats and low comple
 
 ## RNA mapping
 
-STAR will be used to compare the assembled genome with the RNA seq reads, which works by identifying splice-junctions between fusion reads and exons. 
+Hisat2 will be used to compare the assembled genome with the RNA seq reads, which works by identifying splice-junctions between fusion reads and exons. 
 
 ## Evaluation
 
@@ -40,7 +40,7 @@ The assembly will be structurally and functionally annotated using BRAKER3 and E
 
 ## Read counting
 
-To enable differential expression analysis, expression levels need to be quantified. This will be done by using the software featureCounts/htseq to count the number of reads mapping to different genomic features.
+To enable differential expression analysis, expression levels need to be quantified. This will be done by using the software featureCounts to count the number of reads mapping to different genomic features.
 
 ## Differential expression analysis
 
@@ -58,7 +58,7 @@ The differential expression analysis will be performed using DESeq2, an R packag
 |15/4|16/4|Mapping|Long-read assembly|Map short reads against long read assembly|BWA|~2 h (2 cores)|
 |16/4|21/4|DNA assembly|Illumina|Polish long read assembly|Pilon|~25 h (2 cores, including read mapping)|
 |21/4|24/4|DNA Assembly|Polished Genome Assembly|Detect repeats and low complexity regions|RepeatMasker|~12 h (2 cores)|
-|24/4|28/4|Mapping|RNA-seq|Map RNA-seq against genome assembly|STAR|~1 h (8 cores)|
+|24/4|28/4|Mapping|RNA-seq|Map RNA-seq against genome assembly|Hisat2|~1 h (8 cores)|
 |24/4|28/4|Assembly Evaluation|Polished Assembly|Assesses genome assembly completeness|BUSCO|NA|
 |24/4|28/4|Assembly Evaluation|Polished Assembly|Evaluates quality of assembly|QUAST|~15 min (1 core)|
 |28/4|5/5|Annotation|Genome Assembly|Structural annotation of genome|Braker3|~32 h (1 core)|
