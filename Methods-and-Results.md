@@ -135,11 +135,14 @@ Braker3
 
 ## 4.2 Functional annotation
 
-
-## 4.3 Read counting
+EggNOGmapper
 
 # 5 Differential expression
 
-## featureCounts
+## 5.1 Read counting
 
-## DESeq2
+featureCounts
+
+## 5.2 Expression analysis
+
+DESeq2
