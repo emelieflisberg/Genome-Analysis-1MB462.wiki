@@ -6,13 +6,13 @@ This page displays what steps and analyses have been performed, and the results 
 
 The Illumina short reads were paired end, allowing higher accuracy and of alignment and genome assembly.
 
-### 1.1.1 Trimmomatic
+### 1.1.1 Trimming
 
 The software Trimmomatic was run on the Illumina short reads to trim and remove adaptors and low quality base-calls. Both paired and unpaired reads were produced by the softwares, but only the paired reads will be used moving forward. 
 
 Bases at the start and at the end of the read were trimmed if their quality score was below 20. If the average quality dropped below 15 in a sliding window of size 4 was, the read was trimmed from that point onward. Lastly, all reads shorter than 50 basepairs were discarded
 
-### 1.1.2 FastQC
+### 1.1.2 Quality control
 
 The software FastQC was used to quality control the Illumina short reads both before and after the trimming and removal of adaptors and low quality base-calls.  
 
@@ -53,13 +53,16 @@ The reports of the raw and trimmed reverse short reads were similar to those of 
 
 ## 1.2 RNA-seq
 
-# 2 Assembling chromosome 3
+### 1.2.1 Trimming
+### 1.2.2 Quality control
 
-The chromosome 3 was assembled using the Nanopore long read sequencing data, and the trimmed Illumina paired end forward and reverse sequencing data.
+# 2 Assembly
 
-## 2.1 Long read assembly
+## 2.1 Assembling chromosome 3
 
-### 2.1.1 Flye
+The chromosome 3 genome was assembled using the Nanopore long read sequencing data, and the trimmed Illumina paired end forward and reverse sequencing data.
+
+### 2.1.1 Long-read assembly
 
 The Nanopore long read sequences were assembled using the software Flye. The flye.log output file reported a total assembly length of 16,823,629, consisting of 43 contigs, and with N50 = 2,073,827.
 
@@ -67,13 +70,13 @@ The software Bandage was used to visualise the assembly graph, which can be seen
 
 <img width="499" height="404" alt="Skärmavbild 2026-05-19 kl  10 23 52" src="https://github.com/user-attachments/assets/b59972d8-2c68-4a33-a051-2894259c5adb" />
 
-## 2.2 Polishing of assembly
+## 2.2 Polishing
 
-### 2.2.1 BWA
+### 2.2.1 Mapping short-reads
 
 The trimmed paired-end short reads were mapped against the long read assembly using the software BWA-MEM2. The SAM output file was sorted and converted into .bam format with SAMtools, generating one output file containing alignments, and one BAM index file (.bai).
 
-### 2.2.2 Pilon
+### 2.2.2 Polishing of assembly
 
 The long read assembly was polished by using the software Pilon and the BWA alignment to identify and correct inconsistencies between the mapped Illumina short reads and the long read assembly.
 
@@ -81,47 +84,59 @@ According to the output file, the paired-end short-read fragments had a mean cov
 
 ## 2.3 Assembly evaluation
 
-### 2.3.1 Quast
+### 2.3.1 Quality
 
 The software Quast was used to evaluate the quality of the polished assembly of chromosome 3. 
 
 The complete assembly was of length 16,906,993, consisting of 43 contigs, where the largest was 5,064,073 base pairs long. The value of N50 was 2,078,041, implying that all contigs longer than 2 million base pairs make up at least half of the assembled sequence. The value of L50 was 3, indicating that half of the assembly length was contained within three contigs. The GC content was 41.90%.
    
-### 2.3.2 BUSCO
+### 2.3.2 Completeness
 
-The software BUSCO was used to asses the completeness of the genome assembly, evaluated based on evolutionary conserved genes. dataset embryophyta_odb10  
+The software BUSCO was used to asses the completeness of the genome assembly, evaluated based on evolutionary conserved genes. This assessment used the embryophyta_odb10 lineage to browse for conserved gene orthologs. 
 
-A summary of the results is shown in the table below:
+According to the summary of the results displayed in the table below, 152 conserved genes, out of the 1614 BUSCO groups, were found in the genome assembly. The majority was single copy, while six of them were duplicated. 90.1% of the genes in the BUSCO groups were not found in the assembly, which is to be expected due to the assembled genome consisting of one single chromosome out of 14 in total.
 
-|Metric|Value||
+|Metric|Value|percentage|
 |----|----|----|
-|Complete BUSCOs (C)|152||
-|Complete and single-copy BUSCOs (S) |146||
-|Complete and duplicated BUSCOs (D)|6||
-|Fragmented BUSCOs (F)|7||
-|Missing BUSCOs (M)| 1455 ||
-|Total BUSCO groups searched | 1614 ||
- 
+|Complete BUSCOs (C)|152|9.4%|
+|Complete and single-copy BUSCOs (S) |146|9.0%|
+|Complete and duplicated BUSCOs (D)|6|0.4%|
+|Fragmented BUSCOs (F)|7|0.4%|
+|Missing BUSCOs (M)| 1455 |90.1%|
+|Total BUSCO groups searched | 1614 |100%|
+
+# 3 Annotation preparation
+
+## 3.1 Genome Masking
+
+The softwares RepeatModeler and RepeatMasker were used to detect and mask repeats and low complexity regions by screening the polished assembly. The purpose of this is to avoid RNA seq mapping to these regions.
+
+The first step was to, based on the genome assembly, create a database. The software RepeatModeler used this database while scanning the the assembly to detect the repeats and low complexity regions. To avoid unnecessary loss of data, these regions were softmasked by RepeatMasker, by replacing the sequences with their respective lowercase letters, leaving the non-masked assembly as uppercase.
+
+The number of masksd base pairs and their corresponding proportion of the genome assembly can be read in the table below.
+
+|Category|Length occupied (bp)|Percentage of sequence|
+|---|---|---|
+|Retroelements|1,209,307|7.15 %|
+|LTR elements|1,209,307|7.15 %|
+|DNA transposons|174215|1.03 %|
+|Unclassified|2007548|11.87 %|
+|Total interspersed repeats|3391070|20.06 %|
+
+## 3.2 RNA mapping
+
+Hisat2
+
+# 4 Annotation
+
+## 4.1 Structural annotation
+
+Braker3
+
+## 4.2 Functional annotation
 
 
-# 3 Annotation
-
-### 2.2.3 RepeatMasker
-
-The software RepeatMasker was used to detect and mask repeats and low complexity regions by screening the assembly.
-
-
-## 3.1 prepossessing Trimmomatic and FastQC
-
-RNA mapping
-
-## 3.2 Hisat2
-
-# 4 
-
-## Braker3
-
-## EggNOGmapper
+## 4.3 Read counting
 
 # 5 Differential expression
 
