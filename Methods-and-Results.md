@@ -56,13 +56,11 @@ The reports of the raw and trimmed reverse short reads were similar to those of 
 ### 1.2.1 Trimming
 ### 1.2.2 Quality control
 
-# 2 Assembly
-
-## 2.1 Assembling chromosome 3
+# 2 Assembling chromosome 3
 
 The chromosome 3 genome was assembled using the Nanopore long read sequencing data, and the trimmed Illumina paired end forward and reverse sequencing data.
 
-### 2.1.1 Long-read assembly
+## 2.1 Long-read assembly
 
 The Nanopore long read sequences were assembled using the software Flye. The flye.log output file reported a total assembly length of 16,823,629, consisting of 43 contigs, and with N50 = 2,073,827.
 
