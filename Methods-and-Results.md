@@ -68,8 +68,19 @@ The software FastQC was used to quality control the RNA seq reads both before an
 An overview and comparison of the reports of the raw and trimmed RNA reads can be seen in the following images. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
 
 |Sample|Raw|Trimmed|
-|---|---|---|---|---|
-||||||
+|---|---|---|
+|Heat treated 1 forward|||
+|Heat treated 1 reverse|||
+|Heat treated 2 forward|||
+|Heat treated 2 reverse|||
+|Heat treated 3 forward|||
+|Heat treated 3 reverse|||
+|Control 1 forward|||
+|Control 1 reverse|||
+|Control 2 forward|||
+|Control 2 reverse|||
+|Control 3 forward|||
+|Control 3 reverse|||
 
 
 
