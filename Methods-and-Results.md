@@ -155,24 +155,36 @@ The number of masksd base pairs and their corresponding proportion of the genome
 
 ## 3.2 RNA mapping
 
-Hisat2
+The software Hisat2 was used to map all twelve RNA sequences to the polished and soft masked assembly. The output files contingent alignments were converted to .bam format, and BAM index files were generated using SAMtools.
 
 # 4 Annotation
 
+The genome assembly of chromosome 3 was structurally and functionally annotated.
+
 ## 4.1 Structural annotation
 
-Braker3
+The structural annotation was performed with the software Braker3, based on the mapped RNA-seq reads and the polished and masked genome assembly. The purpose of this is to predict gene models. A summary of the predicted genomic features is shown in the table below.
+
+|Feature|Count|
+|---|---|
+| gene | 1810 |
+| transcript |1977|
+| mRNA | 101 |
+| exon | 9493 |
+| CDS | 9493 |
 
 ## 4.2 Functional annotation
 
-EggNOGmapper
+Functional annotation was performed using the software EggNOGmapper, which assigns COG functional categories, gene ontology (GO) terms, and protein descriptions to the predicted gene models.
 
 # 5 Differential expression
 
+Expression levels were quantified to enable differential expression analysis. Differential expression analysis were then performed to identify genes related to heat stress.
+
 ## 5.1 Read counting
 
-featureCounts
+To quantify expression levels, the software featureCounts was used
 
 ## 5.2 Expression analysis
 
-DESeq2
+The differential expression analysis was performed using the software DESeq2, which is an R package testing for differential expression.
