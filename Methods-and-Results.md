@@ -69,23 +69,33 @@ An overview and comparison of the reports of the raw and trimmed RNA reads can b
 
 |Sample|Raw|Trimmed|
 |---|---|---|
-|Heat treated 1 forward|||
-|Heat treated 1 reverse|||
-|Heat treated 2 forward|||
-|Heat treated 2 reverse|||
-|Heat treated 3 forward|||
-|Heat treated 3 reverse|||
-|Control 1 forward|||
-|Control 1 reverse|||
-|Control 2 forward|||
-|Control 2 reverse|||
-|Control 3 forward|||
-|Control 3 reverse|||
+|Heat treated 1 forward|<img width="434" height="324" alt="Skärmavbild 2026-05-21 kl  22 13 28" src="https://github.com/user-attachments/assets/cd654a86-a661-4805-8231-4b832d0987f9" />|<img width="430" height="326" alt="Skärmavbild 2026-05-21 kl  22 13 07" src="https://github.com/user-attachments/assets/89cafc67-3704-4c43-8a46-5fa215e6bd33" />|
+|Heat treated 1 reverse|<img width="431" height="331" alt="Skärmavbild 2026-05-21 kl  22 39 38" src="https://github.com/user-attachments/assets/3528c458-536b-42d7-b5e7-b3fea637f95b" />|<img width="435" height="327" alt="Skärmavbild 2026-05-21 kl  22 39 25" src="https://github.com/user-attachments/assets/33a4d03e-05eb-4ef5-9fb2-f13e7838a8a1" />|
+|Heat treated 2 forward|<img width="440" height="324" alt="Skärmavbild 2026-05-21 kl  22 40 13" src="https://github.com/user-attachments/assets/297e62b5-1a15-4d1b-8f51-b692652ea6d3" />|<img width="429" height="330" alt="Skärmavbild 2026-05-21 kl  22 39 58" src="https://github.com/user-attachments/assets/1b3264f3-509a-4532-8803-43c6e7e9b44a" />|
+|Heat treated 2 reverse|<img width="438" height="339" alt="Skärmavbild 2026-05-21 kl  22 41 01" src="https://github.com/user-attachments/assets/38b19e0d-71c6-4a77-86be-6c75e13c091b" />|<img width="437" height="326" alt="Skärmavbild 2026-05-21 kl  22 40 44" src="https://github.com/user-attachments/assets/8ab3528c-dfda-4207-9a36-bec21ff70ad7" />|
+|Heat treated 3 forward|<img width="436" height="327" alt="Skärmavbild 2026-05-21 kl  22 41 34" src="https://github.com/user-attachments/assets/3ce4d31c-55bc-4809-ae8d-75f2207d9dc4" />|<img width="434" height="322" alt="Skärmavbild 2026-05-21 kl  22 41 24" src="https://github.com/user-attachments/assets/3610780d-b0c6-4f35-a54d-d9bd68c20738" />|
+|Heat treated 3 reverse|<img width="451" height="329" alt="Skärmavbild 2026-05-21 kl  22 42 05" src="https://github.com/user-attachments/assets/3dc10b05-254f-4308-909f-596ac51f4484" />|<img width="439" height="338" alt="Skärmavbild 2026-05-21 kl  22 41 47" src="https://github.com/user-attachments/assets/fa2ee6c2-9052-43a0-a792-33af37f233f8" />|
+|Control 1 forward|<img width="432" height="332" alt="Skärmavbild 2026-05-21 kl  22 43 18" src="https://github.com/user-attachments/assets/002bf5f3-01e8-4fdc-81ad-454867eab57c" />|<img width="438" height="325" alt="Skärmavbild 2026-05-21 kl  22 43 07" src="https://github.com/user-attachments/assets/01435be6-23cc-4d63-be64-4615c6017abd" />|
+|Control 1 reverse|<img width="437" height="333" alt="Skärmavbild 2026-05-21 kl  22 43 30" src="https://github.com/user-attachments/assets/a1c31bbb-2727-4556-8255-90e8833e8ea9" />|<img width="445" height="334" alt="Skärmavbild 2026-05-21 kl  22 42 28" src="https://github.com/user-attachments/assets/a0ab2643-5ff2-4d71-9af7-df92da083a9d" />|
+|Control 2 forward|<img width="430" height="322" alt="Skärmavbild 2026-05-21 kl  22 38 28" src="https://github.com/user-attachments/assets/c4425ff2-5941-4eb2-a616-f0c3251fea3b" />|<img width="431" height="325" alt="Skärmavbild 2026-05-21 kl  22 38 51" src="https://github.com/user-attachments/assets/00fa09b4-32b4-486b-bb23-4028050381ca" />|
+|Control 2 reverse|<img width="430" height="331" alt="Skärmavbild 2026-05-21 kl  22 37 57" src="https://github.com/user-attachments/assets/0796507d-8f92-4dbb-aa7e-855c8bf21c45" />|<img width="439" height="328" alt="Skärmavbild 2026-05-21 kl  22 38 13" src="https://github.com/user-attachments/assets/f50a6c4e-080d-43f3-817b-451d65ea8217" />|
+|Control 3 forward|<img width="433" height="330" alt="Skärmavbild 2026-05-21 kl  22 37 18" src="https://github.com/user-attachments/assets/711772b8-7702-4def-a913-59b235e6cf74" />|<img width="434" height="327" alt="Skärmavbild 2026-05-21 kl  22 37 44" src="https://github.com/user-attachments/assets/7bdba685-c667-44de-82e2-852e201bcf4a" />|
+|Control 3 reverse|<img width="429" height="331" alt="Skärmavbild 2026-05-21 kl  22 36 41" src="https://github.com/user-attachments/assets/002f249f-4176-4c49-bf0c-0b061e23b8d8" />|<img width="432" height="325" alt="Skärmavbild 2026-05-21 kl  22 36 59" src="https://github.com/user-attachments/assets/5f5d61b7-bcc6-432b-a570-e2ec9320d4f6" />|
 
+22,254,075
+21,709,494
 
+21,629,229
+21,059,218
 
+22,229,513
+21,712,641
 
+All raw samples contained approximately 22-23 million sequence with 51-52% GC content. Roughly half a million sequences were removed during trimming, and the post-trim GC content remained the same at 51-52%.
 
+Furthermore, the report of all samples warned about the following both before and after trimming: 
+- An imbalance in the nucleotide composition by more than 20%
+- Presence of sequence duplications of more than 50%.
 
 # 2 Assembling chromosome 3
 
