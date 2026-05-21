@@ -4,13 +4,13 @@ This page displays what steps and analyses have been performed, and the results 
 
 ## 1.1 Illumina short reads
 
-The Illumina short reads were paired end, allowing higher accuracy and of alignment and genome assembly.
+The Illumina short reads were paired end, allowing higher accuracy of alignment and genome assembly.
 
 ### 1.1.1 Trimming
 
 The software Trimmomatic was run on the Illumina short reads to trim and remove adaptors and low quality base-calls. Both paired and unpaired reads were produced by the softwares, but only the paired reads will be used moving forward. 
 
-Bases at the start and at the end of the read were trimmed if their quality score was below 20. If the average quality dropped below 15 in a sliding window of size 4 was, the read was trimmed from that point onward. Lastly, all reads shorter than 50 basepairs were discarded
+Bases at the start and at the end of the read were trimmed if their quality score was below 20. If the average quality dropped below 15 in a sliding window of size 4, the read was trimmed from that point onward. Lastly, all reads shorter than 50 basepairs were discarded
 
 ### 1.1.2 Quality control
 
@@ -53,8 +53,28 @@ The reports of the raw and trimmed reverse short reads were similar to those of 
 
 ## 1.2 RNA-seq
 
+This project used six RNA seq samples, three of which were samples from exposure to heat stress, and the other were three controls from regular growth conditions. The RNA seq reads were paired end, resulting in a total of twelve read files, and allowing higher accuracy of alignment.
+
 ### 1.2.1 Trimming
+
+The software Trimmomatic was run on the RNA seq forward and reverse reads to trim and remove adaptors and low quality base-calls. Both paired and unpaired reads were produced by the softwares, but only the paired reads will be used moving forward. 
+
+Bases at the start and at the end of the read were trimmed if their quality score was below 20. If the average quality dropped below 15 in a sliding window of size 4, the read was trimmed from that point onward. Lastly, all reads shorter than 50 basepairs were discarded
+
 ### 1.2.2 Quality control
+
+The software FastQC was used to quality control the RNA seq reads both before and after the trimming and removal of adaptors and low quality base-calls.  
+
+An overview and comparison of the reports of the raw and trimmed RNA reads can be seen in the following images. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
+
+|Sample|Raw|Trimmed|
+|---|---|---|---|---|
+||||||
+
+
+
+
+
 
 # 2 Assembling chromosome 3
 
