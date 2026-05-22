@@ -189,6 +189,7 @@ Functional annotation was performed using the software EggNOGmapper, which assig
 Of 1429 proteins analysed, 1325 were functionally annotated. The number of proteins assigned to each COG category is displayed in Figure 2.
 
 <img width="1337" height="451" alt="Rplot01" src="https://github.com/user-attachments/assets/158ef321-2670-41a2-865d-64f44e0f573f" />
+
 _Figure 2: Bar plot displaying the number of proteins assigned to each COG category and their description._
 
 # 5 Differential expression
@@ -226,6 +227,7 @@ The differential expression analysis was performed using the software DESeq2, wh
 Displayed below is the principal component analysis (PCA) plot (Figure 3), which shows that the expression pattern of control 1 differs to control 2 and 3, which are similar. All heat treated samples have a clear clustering.
 
 <img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
+
 _Figure 3: PCA plot of expression patterns the heat treated samples and the controls._
 
 Upregulated and down regulated genes were determined by using log2 fold change, with threshold |Log2FoldChange| > 1, and significant genes were determined by using p-value < 0.05. 445 statistically significant genes were found, of which 212 were up regulated and 233 were down regulated. Moving forward, only the 15 most significant genes will be analysed.
@@ -233,6 +235,7 @@ Upregulated and down regulated genes were determined by using log2 fold change, 
 Shown below is the Volcano plot with the top 15 most significant genes marked (Figure 4). Labels are based on the annotation by EggNOGmapper, see table 8, and genes not annotated by EggNOGmapper are labeled with the gene ID given by featureCounts.
 
 <img width="1620" height="902" alt="Rplot04" src="https://github.com/user-attachments/assets/fe2152f8-29d4-4e67-a114-aaea15c497ad" />
+
 _Figure 4: Volcano plot displaying up and down regulated genes, with the top 15 most significant genes labeled. Labels are based on the description given by EggNOGmapper, see Table 8, or gene ID given by featureCounts._
 
 An overview of the top 15 most significant genes with statistics, descriptions, and their corresponding labels in the Volcano plot, is given in Table 8.
