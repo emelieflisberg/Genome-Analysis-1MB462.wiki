@@ -228,7 +228,7 @@ Displayed below is the principal component analysis (PCA) plot (Figure 3), which
 <img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
 _Figure 3: PCA plot of expression patterns the heat treated samples and the controls._
 
-Upregulated and down regulated genes were determined by using log2 fold change, with threshold |Log2FoldChange| > 1, and significant genes were determined by using p-value < 0.05. 15 of
+Upregulated and down regulated genes were determined by using log2 fold change, with threshold |Log2FoldChange| > 1, and significant genes were determined by using p-value < 0.05. 445 statistically significant genes were found, of which 212 were up regulated and 233 were down regulated. Moving forward, only the 15 most significant genes will be analysed.
 
 Shown below is the Volcano plot with the top 15 most significant genes marked (Figure 4). Labels are based on the annotation by EggNOGmapper, see table 8, and genes not annotated by EggNOGmapper are labeled with the gene ID given by featureCounts.
 
@@ -246,17 +246,17 @@ _Table 8: Overview of the top 15 most significant genes with labels correspondin
 |NAT|   g674| Downregulated   |   -3.750058| 9.595000e-19|0.0|F|nucleobase-ascorbate transporter|
 |IMP DUF92|   g170 |  Upregulated    |   5.456163| 1.783595e-18|2.77e-166|S|Integral membrane protein DUF92|
  |Vasohibin|    g69 |  Upregulated     |  2.357313| 5.414166e-15|2.43e-181|S|Vasohibin|
-|g261|    g261 |  Unregulated      | 4.916664| 7.102100e-15|-|-|-|
+|g261|    g261 |  Unregulated      | 4.916664| 7.102100e-15|NA| NA | NA |
   |HSP70|  g764  | Upregulated |      4.407918| 1.001187e-13|0.0|O|Belongs to the heat shock protein 70 family|
- |g718|   g718   |Upregulated  |     4.432826| 2.970383e-13|-|-|-|
+ |g718|   g718   |Upregulated  |     4.432826| 2.970383e-13|NA| NA | NA |
  |NAM|  g1104| Downregulated   |   -2.727944| 3.440769e-13|3.14e-77|K|No apical meristem (NAM) protein|
  |CBP|    g51 |Downregulated    |  -2.504694| 5.536240e-13|7.59e-190|S|Calmodulin-binding protein|
  |HSP60|   g420 |  Upregulated     |  3.618969| 5.536240e-13|0.0|O|Belongs to the chaperonin (HSP60) family|
  |PK|  g1085  | Upregulated      | 2.168940| 2.808572e-12|0.0|G|Belongs to the pyruvate kinase family|
- |g1103|  g1103 |Downregulated   |   -3.978634| 5.414604e-12|-|-|-|
-  |g777|  g777 |  Upregulated    |   3.516437| 7.976520e-12|-|-|-|
+ |g1103|  g1103 |Downregulated   |   -3.978634| 5.414604e-12|NA| NA | NA |
+  |g777|  g777 |  Upregulated    |   3.516437| 7.976520e-12|NA| NA | NA |
 
-Two of the 15 most significant genes were annotated as unregulated heat shock proteins, HSP70 and HSP60 (Figure 4, Table 8).
+Four of the genes had no matches in the database used by EggNOGmapper. Two of the 15 most significant genes were annotated as up regulated heat shock proteins, HSP70 and HSP60 (Figure 4, Table 8).
 
 
 
