@@ -230,7 +230,7 @@ Displayed below is the principal component analysis (PCA) plot (Figure 3), which
 
 _Figure 3: PCA plot of expression patterns the heat treated samples and the controls._
 
-Upregulated and down regulated genes were determined by using log2 fold change, with threshold |Log2FoldChange| > 1, and significant genes were determined by using p-value < 0.05. 445 statistically significant genes were found, of which 212 were up regulated and 233 were down regulated. Moving forward, only the 15 most significant genes will be analysed.
+Upregulated and down regulated genes were determined by using log2 fold change, with threshold |Log2FoldChange| > 1, and significant genes were determined by using p-value < 0.05. 445 statistically significantly differentially expressed genes were found, of which 212 were up regulated and 233 were down regulated. Moving forward, only the 15 most significant genes will be analysed.
 
 Shown below is the Volcano plot with the top 15 most significant genes marked (Figure 4). Labels are based on the annotation by EggNOGmapper, see table 8, and genes not annotated by EggNOGmapper are labeled with the gene ID given by featureCounts.
 
@@ -259,7 +259,7 @@ _Table 8: Overview of the top 15 most significant genes with labels correspondin
  |g1103|  g1103 |Downregulated   |   -3.978634| 5.414604e-12|NA| NA | NA |
   |g777|  g777 |  Upregulated    |   3.516437| 7.976520e-12|NA| NA | NA |
 
-Four of the genes had no matches in the database used by EggNOGmapper. Two of the 15 most significant genes were annotated as up regulated heat shock proteins, HSP70 and HSP60 (Figure 4, Table 8).
+Four of the genes had no matches in the database used by EggNOGmapper. Two of the 15 most significant genes were annotated as up regulated heat shock proteins, HSP70 and HSP60 (Figure 4, Table 8). Although both of these genes received an e-value of 0.0, which is quite high and indicates weak evidence of the match being random, the annotations (heat shock protein which was up regulated during heat stress exposure) seem reasonable.
 
 
 
