@@ -18,8 +18,9 @@ The software FastQC was used to quality control the Illumina short reads both be
 
 #### 1.1.2.1 Quality control of forward Illumina short read
 
-An overview and comparison of the reports of the raw and trimmed forward reads can be seen in the following images. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
+An overview and comparison of the reports of the raw and trimmed forward reads can be seen in the following figures in Table 1. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
 
+_Table 1: Overview and comparison of the reports of the raw and trimmed forward reads_
 |Pre trimming |Post trimming|
 |-------------|-------------|
 |<img width="372" height="206" alt="Skärmavbild 2026-05-19 kl  09 28 19" src="https://github.com/user-attachments/assets/05a1927a-6a82-4d2d-80a7-ef69f1fae7de" />|<img width="451" height="198" alt="Skärmavbild 2026-05-19 kl  09 29 32" src="https://github.com/user-attachments/assets/36881d96-600f-466f-a1f4-066fa86e2bb3" />|
@@ -216,7 +217,7 @@ Displayed below is the principal component analysis (PCA) plot, which shows that
 
 <img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
 
-Shown below is the Volcano plot with the top 15 most significant genes marked.
+Shown below is the Volcano plot with the top 15 most significant genes marked, their labels can be seen in the table.
 <img width="1620" height="902" alt="Rplot04" src="https://github.com/user-attachments/assets/fe2152f8-29d4-4e67-a114-aaea15c497ad" />
 
 An overview of the top 15 most significant genes with statistics, descriptions, and their corresponding labels in the Volcano plot, is given in the table below.
