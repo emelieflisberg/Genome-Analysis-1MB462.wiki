@@ -259,7 +259,7 @@ _Table 8: Overview of the top 15 most significant genes with labels correspondin
  |g1103|  g1103 |Downregulated   |   -3.978634| 5.414604e-12|NA| NA | NA |
   |g777|  g777 |  Upregulated    |   3.516437| 7.976520e-12|NA| NA | NA |
 
-Four of the genes had no matches in the database used by EggNOGmapper. Two of the 15 most significant genes were annotated as up regulated heat shock proteins, HSP70 and HSP60 (Figure 4, Table 8). Although both of these genes received an e-value of 0.0, which is quite high and indicates weak evidence of the match not being random, the annotations (heat shock protein which was up regulated during heat stress exposure) seem reasonable.
+Four of the genes had no matches in the database used by EggNOGmapper. Two of the 15 most significant genes were annotated as up regulated heat shock proteins, HSP70 and HSP60 (Figure 4, Table 8). Both of these genes received an e-value of 0.0, which indicates strong evidence of the match not being random, and the annotations (heat shock protein which was up regulated during heat stress exposure) seem reasonable.
 
 
 
