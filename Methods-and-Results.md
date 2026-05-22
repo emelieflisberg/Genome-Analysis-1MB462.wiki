@@ -102,7 +102,9 @@ The Nanopore long read sequences were assembled using the software Flye. The fly
 The software Bandage was used to visualise the assembly graph, which can be seen in Figure 1 below. As expected, the structure was mostly linear. There was also a larger loop and a few smaller loops and branches, which likely corresponds to repetitive regions that could not be fully resolved by Flye.
 
 <img width="499" height="404" alt="Skärmavbild 2026-05-19 kl  10 23 52" src="https://github.com/user-attachments/assets/b59972d8-2c68-4a33-a051-2894259c5adb" />
+
 _Figure 1: Visualized assembly graph using the software Bandage._
+
 
 ## 2.2 Polishing
 
