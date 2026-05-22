@@ -228,6 +228,8 @@ Displayed below is the principal component analysis (PCA) plot (Figure 3), which
 <img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
 _Figure 3: PCA plot of expression patterns the heat treated samples and the controls._
 
+Upregulated and down regulated genes were determined by using log2 fold change, with threshold |Log2FoldChange| > 1, and significant genes were determined by using p-value < 0.05. 15 of
+
 Shown below is the Volcano plot with the top 15 most significant genes marked (Figure 4). Labels are based on the annotation by EggNOGmapper, see table 8, and genes not annotated by EggNOGmapper are labeled with the gene ID given by featureCounts.
 
 <img width="1620" height="902" alt="Rplot04" src="https://github.com/user-attachments/assets/fe2152f8-29d4-4e67-a114-aaea15c497ad" />
@@ -254,7 +256,7 @@ _Table 8: Overview of the top 15 most significant genes with labels correspondin
  |g1103|  g1103 |Downregulated   |   -3.978634| 5.414604e-12|-|-|-|
   |g777|  g777 |  Upregulated    |   3.516437| 7.976520e-12|-|-|-|
 
-
+Two of the 15 most significant genes were annotated as unregulated heat shock proteins, HSP70 and HSP60 (Figure 4, Table 8).
 
 
 
