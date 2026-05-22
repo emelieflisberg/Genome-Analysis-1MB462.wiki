@@ -183,7 +183,7 @@ Of 1429 proteins analysed, 1325 were functionally annotated. The number of prote
 
 # 5 Differential expression
 
-Expression levels were quantified to enable differential expression analysis. Differential expression analysis were then performed to identify genes related to heat stress.
+Expression levels were quantified to enable differential expression analysis. Differential expression analysis were then performed to identify genes with significantly altered expression levels when exposed to heat stress.
 
 ## 5.1 Read counting
 
@@ -208,8 +208,12 @@ A summary report of the assigned reads (mapped to genes) and unassigned reads is
 |Unassigned_Overlapping_Length|	0|	0|	0|	0|	0|	0|
 |Unassigned_Ambiguity|	13,256|	15,399|	15,774|	10,603|	8,566|	12,214|
 
-
-
 ## 5.2 Expression analysis
 
 The differential expression analysis was performed using the software DESeq2, which is an R package testing for differential expression.
+
+Displayed below is the principal component analysis (PCA) plot, which shows that the expression pattern of control 1 differs to control 2 and 3, which are similar. All heat treated samples have a clear clustering.
+
+<img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
+
+
