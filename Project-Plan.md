@@ -28,7 +28,7 @@ The software RepeatMasker will be used to detect and mask repeats and low comple
 
 ## RNA mapping
 
-Hisat2 will be used to compare the assembled genome with the RNA seq reads, which works by identifying splice-junctions between fusion reads and exons. 
+Hisat2 will be used to map the the RNA seq reads to the assembled genome with the RNA seq reads.
 
 ## Evaluation
 
@@ -58,7 +58,7 @@ The differential expression analysis will be performed using DESeq2, an R packag
 |15/4|16/4|Mapping|Long-read assembly|Map short reads against long read assembly|BWA|~2 h (2 cores)|
 |16/4|21/4|DNA assembly|Illumina|Polish long read assembly|Pilon|~25 h (2 cores, including read mapping)|
 |21/4|24/4|DNA Assembly|Polished Genome Assembly|Detect repeats and low complexity regions|RepeatMasker|~12 h (2 cores)|
-|24/4|28/4|Mapping|RNA-seq|Map RNA-seq against genome assembly|Hisat2|~1 h (8 cores)|
+|24/4|28/4|Mapping|RNA-seq|Map RNA-seq against genome assembly|Hisat2|~2 h (2 cores)|
 |24/4|28/4|Assembly Evaluation|Polished Assembly|Assesses genome assembly completeness|BUSCO|NA|
 |24/4|28/4|Assembly Evaluation|Polished Assembly|Evaluates quality of assembly|QUAST|~15 min (1 core)|
 |28/4|5/5|Annotation|Genome Assembly|Structural annotation of genome|Braker3|~32 h (1 core)|
@@ -68,11 +68,14 @@ The differential expression analysis will be performed using DESeq2, an R packag
 |19/5|22/5|Update and polish wiki|NA|NA|NA|NA|
 |26/5|26/5|Project presentation|NA|NA|NA|NA|
 
-
 # Data Management Plan
 
-The working directory will contain three folders: Data, Code and Analysis. The Data folder will contain both raw data and data produced during analyses. The Code folder will store all scripts used. The Analysis folder will contain the different analyses.
+The working directory in Uppmax has 64GB storage and will contain three folders: _Data_, _Code_ and _Output_slurm_. The folder _Data_ will contain one subfolder for each software, with additional subfolders if the software is used more than once, and separate folders for raw data needed. Data and result files produced during analyses will be stored in the respective folder of the software used. The folder _Code_ will store all scripts (slurms) used. The folder _Output_slurms_ will contain the .out and .err files produced when running slurms.
 
-Files will have descriptive file names. Each folder will contain a README file describing the contents of the folder.
+The occupied storage in Uppmax will be checked regularly. Unnecessary files from failed runs will be deleted. If storage is close to running out, unnecessariy file will be compressed or deleted, and as a last resort files may be moved to the shared space on Uppmax
 
-GitHub will be used as version control system for the code.
+RStudious will be use to run one software (DESeq2), and to plot some figures. 
+
+Files will have descriptive file names Mostly based on the software and/or sequence used.
+
+GitHub will be used as version control system for the code, storing slurms and the RStudios script of all analyses.
