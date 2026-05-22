@@ -179,7 +179,7 @@ Functional annotation was performed using the software EggNOGmapper, which assig
 
 Of 1429 proteins analysed, 1325 were functionally annotated. The number of proteins assigned to each COG category is displayed in the bar plot below.
 
-<img width="1132" height="902" alt="Rplot" src="https://github.com/user-attachments/assets/6c69fa1d-5fcc-4bd3-9468-112e71b782de" />
+<img width="2674" height="902" alt="Rplot01" src="https://github.com/user-attachments/assets/158ef321-2670-41a2-865d-64f44e0f573f" />
 
 # 5 Differential expression
 
