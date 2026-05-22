@@ -20,7 +20,7 @@ The software FastQC was used to quality control the Illumina short reads both be
 
 An overview and comparison of the reports of the raw and trimmed forward reads can be seen in the following figures in Table 1. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
 
-_Table 1: Overview and comparison of the reports of the raw and trimmed forward reads_
+_Table 1: Overview and comparison of the reports of the raw and trimmed forward reads._
 |Pre trimming |Post trimming|
 |-------------|-------------|
 |<img width="372" height="206" alt="Skärmavbild 2026-05-19 kl  09 28 19" src="https://github.com/user-attachments/assets/05a1927a-6a82-4d2d-80a7-ef69f1fae7de" />|<img width="451" height="198" alt="Skärmavbild 2026-05-19 kl  09 29 32" src="https://github.com/user-attachments/assets/36881d96-600f-466f-a1f4-066fa86e2bb3" />|
@@ -40,8 +40,9 @@ These warnings remained in the post trim report.
 
 #### 1.1.2.2 Quality control of reverse Illumina short read
 
-An overview and comparison of the reports of the raw and trimmed reverse reads can be seen in the following images. Similar to the raw forward reads, the raw reverse reads indicated a high quality dataset, but the reverse reads were still trimmed, for the same reason as mentioned earlier.
+An overview and comparison of the reports of the raw and trimmed reverse reads can be seen in the following images in Table 2. Similar to the raw forward reads, the raw reverse reads indicated a high quality dataset, but the reverse reads were still trimmed, for the same reason as mentioned earlier.
 
+_Table 2: Overview and comparison of the reports of the raw and trimmed reverse reads._
 |Pre trimming |Post trimming|
 |-------------|-------------|
 |<img width="373" height="196" alt="Skärmavbild 2026-05-19 kl  09 34 36" src="https://github.com/user-attachments/assets/4fef33ad-9a8b-4bed-a9e3-841a54b43f62" />|<img width="449" height="192" alt="Skärmavbild 2026-05-19 kl  09 35 10" src="https://github.com/user-attachments/assets/463c3591-94c0-43b6-a278-dec8ba3a014a" />|
@@ -66,8 +67,9 @@ Bases at the start and at the end of the read were trimmed if their quality scor
 
 The software FastQC was used to quality control the RNA seq reads both before and after the trimming and removal of adaptors and low quality base-calls.  
 
-An overview and comparison of the per base sequence quality of the raw and trimmed RNA reads is displayed in the following images. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
+An overview and comparison of the per base sequence quality of the raw and trimmed RNA reads is displayed in the following images in table 3. Although the report of the raw reads indicated the dataset was of high quality, the short reads were trimmed to further improve alignment and polishing steps.
 
+_Table 3: Overview and comparison of the per base sequence quality of the raw and trimmed RNA-seq reads._
 |Sample|Raw|Trimmed|
 |---|---|---|
 |Heat treated 1 forward|<img width="434" height="324" alt="Skärmavbild 2026-05-21 kl  22 13 28" src="https://github.com/user-attachments/assets/cd654a86-a661-4805-8231-4b832d0987f9" />|<img width="430" height="326" alt="Skärmavbild 2026-05-21 kl  22 13 07" src="https://github.com/user-attachments/assets/89cafc67-3704-4c43-8a46-5fa215e6bd33" />|
@@ -97,9 +99,10 @@ The chromosome 3 genome was assembled using the Nanopore long read sequencing da
 
 The Nanopore long read sequences were assembled using the software Flye. The flye.log output file reported a total assembly length of 16,823,629, consisting of 43 contigs, and with N50 = 2,073,827.
 
-The software Bandage was used to visualise the assembly graph, which can be seen below. As expected, the structure was mostly linear. There was also a larger loop and a few smaller loops and branches, which likely corresponds to repetitive regions that could not be fully resolved by Flye.
+The software Bandage was used to visualise the assembly graph, which can be seen in Figure 1 below. As expected, the structure was mostly linear. There was also a larger loop and a few smaller loops and branches, which likely corresponds to repetitive regions that could not be fully resolved by Flye.
 
 <img width="499" height="404" alt="Skärmavbild 2026-05-19 kl  10 23 52" src="https://github.com/user-attachments/assets/b59972d8-2c68-4a33-a051-2894259c5adb" />
+_Figure 1: Visualized assembly graph using the software Bandage._
 
 ## 2.2 Polishing
 
@@ -125,8 +128,9 @@ The complete assembly was of length 16,906,993, consisting of 43 contigs, where 
 
 The software BUSCO was used to asses the completeness of the genome assembly, evaluated based on evolutionary conserved genes. This assessment used the embryophyta_odb10 lineage to browse for conserved gene orthologs. 
 
-According to the summary of the results displayed in the table below, 152 conserved genes, out of the 1614 BUSCO groups, were found in the genome assembly. The majority was single copy, while six of them were duplicated. 90.1% of the genes in the BUSCO groups were not found in the assembly, which is to be expected due to the assembled genome consisting of one single chromosome out of 14 in total.
+According to the summary of the results displayed in Table 4 below, 152 conserved genes, out of the 1614 BUSCO groups, were found in the genome assembly. The majority was single copy, while six of them were duplicated. 90.1% of the genes in the BUSCO groups were not found in the assembly, which is to be expected due to the assembled genome consisting of one single chromosome out of 14 in total.
 
+Table 4: Summary of the results of the BUSCO evaluation, showing the completeness of the genome assembly._
 |Metric|Value|percentage|
 |----|----|----|
 |Complete BUSCOs (C)|152|9.4%|
@@ -144,8 +148,9 @@ The softwares RepeatModeler and RepeatMasker were used to detect and mask repeat
 
 The first step was to, based on the genome assembly, create a database. The software RepeatModeler used this database while scanning the the assembly to detect the repeats and low complexity regions. To avoid unnecessary loss of data, these regions were softmasked by RepeatMasker, by replacing the sequences with their respective lowercase letters, leaving the non-masked assembly as uppercase.
 
-The number of masksd base pairs and their corresponding proportion of the genome assembly can be read in the table below.
+The number of masked base pairs and their corresponding proportion of the genome assembly can be read in Table 5 below.
 
+Table 5: Summary statistics of the masked base pairs._
 |Category|Length occupied (bp)|Percentage of sequence|
 |---|---|---|
 |Retroelements|1,209,307|7.15 %|
@@ -164,8 +169,9 @@ The genome assembly of chromosome 3 was structurally and functionally annotated.
 
 ## 4.1 Structural annotation
 
-The structural annotation was performed with the software Braker3, based on the mapped RNA-seq reads and the polished and masked genome assembly. The purpose of this is to predict gene models. A summary of the predicted genomic features is shown in the table below.
+The structural annotation was performed with the software Braker3, based on the mapped RNA-seq reads and the polished and masked genome assembly. The purpose of this is to predict gene models. A summary of the predicted genomic features is shown in Table 6 below.
 
+Table 6: Summary of genomic features predicted by Braker3._
 |Feature|Count|
 |---|---|
 | gene | 1810 |
@@ -178,9 +184,10 @@ The structural annotation was performed with the software Braker3, based on the 
 
 Functional annotation was performed using the software EggNOGmapper, which assigns COG functional categories, gene ontology (GO) terms, and protein descriptions to the predicted gene models.
 
-Of 1429 proteins analysed, 1325 were functionally annotated. The number of proteins assigned to each COG category is displayed in the bar plot below.
+Of 1429 proteins analysed, 1325 were functionally annotated. The number of proteins assigned to each COG category is displayed in Figure 2.
 
 <img width="1337" height="451" alt="Rplot01" src="https://github.com/user-attachments/assets/158ef321-2670-41a2-865d-64f44e0f573f" />
+Figure 2: Bar plot displaying the number of proteins assigned to each COG category and their description._
 
 # 5 Differential expression
 
@@ -190,8 +197,9 @@ Expression levels were quantified to enable differential expression analysis. Di
 
 To quantify expression levels, the software featureCounts was used. By assigning read pairs from the RNA sequence sample to the annotated genes, it created a count matrix containing information such as gene identifier, length, and number of assigned read pairs for each of the RNA samples.
 
-A summary report of the assigned reads (mapped to genes) and unassigned reads is given in the table below. Approximately 1.4-1.6 million read pairs of each RNA seq sample were successfully assigned to annotated genes, and roughly 19-20 million read pairs were unassigned, which was expected since the RNA sequence data was mapped to a single chromosome instead of all 14.
+A summary report of the mapped to genes and the unassigned reads is given in Table 7. Approximately 1.4-1.6 million read pairs of each RNA seq sample were successfully assigned to annotated genes, and roughly 19-20 million read pairs were unassigned, which was expected since the RNA sequence data was mapped to a single chromosome instead of all 14.
 
+Table 7: Summary of assigned and unassigned read pairs._
 |Control 1|Control 2|Control 3|Heat treated 1|Heat treated 2|Heat treated 3|
 |---|---|---|---|---|---|
 |Assigned|1584840|1,382,809|1,449,534|1,447,515|1,450,829|1,592,828|
@@ -213,15 +221,19 @@ A summary report of the assigned reads (mapped to genes) and unassigned reads is
 
 The differential expression analysis was performed using the software DESeq2, which is an R package testing for differential expression.
 
-Displayed below is the principal component analysis (PCA) plot, which shows that the expression pattern of control 1 differs to control 2 and 3, which are similar. All heat treated samples have a clear clustering.
+Displayed below is the principal component analysis (PCA) plot (Figure 3), which shows that the expression pattern of control 1 differs to control 2 and 3, which are similar. All heat treated samples have a clear clustering.
 
 <img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
+Figure 3: PCA plot of expression patterns the heat treated samples and the controls._
 
-Shown below is the Volcano plot with the top 15 most significant genes marked, their labels can be seen in the table.
+Shown below is the Volcano plot with the top 15 most significant genes marked (Figure 4). Labels are based on the annotation by EggNOGmapper, see table 8, and genes not annotated by EggNOGmapper are labeled with the gene ID given by featureCounts.
+
 <img width="1620" height="902" alt="Rplot04" src="https://github.com/user-attachments/assets/fe2152f8-29d4-4e67-a114-aaea15c497ad" />
+_Figure 4: Volcano plot displaying up and down regulated genes, with the top 15 most significant genes labeled. Labels are based on the description given by EggNOGmapper, see Table 8, or gene ID given by featureCounts._
 
-An overview of the top 15 most significant genes with statistics, descriptions, and their corresponding labels in the Volcano plot, is given in the table below.
+An overview of the top 15 most significant genes with statistics, descriptions, and their corresponding labels in the Volcano plot, is given in Table 8.
 
+Table 8: Overview of the top 15 most significant genes with labels corresponding to the volcano plot._
 |Label|Gene ID|Regulation|log2FoldChange|padj|e-value|Cog Category|Description|
 |-|-|-|-|-|-|-|-|
 |PA1|g1173| Downregulated|      -6.210716| 3.460524e-21|8.97e-42|O|Belongs to the peptidase A1 family|
