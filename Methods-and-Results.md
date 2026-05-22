@@ -163,7 +163,7 @@ _Table 5: Summary statistics of the masked base pairs._
 
 ## 3.2 RNA mapping
 
-The software Hisat2 was used to map all twelve RNA sequences to the polished and soft masked assembly. The output files contingent alignments were converted to .bam format, and BAM index files were generated using SAMtools.
+The software Hisat2 was used to map all twelve RNA sequences to the polished and softmasked assembly. The output files containing alignments were converted to .bam format, and BAM index files were generated using SAMtools.
 
 # 4 Annotation
 
