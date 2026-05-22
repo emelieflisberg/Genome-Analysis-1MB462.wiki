@@ -177,6 +177,10 @@ The structural annotation was performed with the software Braker3, based on the 
 
 Functional annotation was performed using the software EggNOGmapper, which assigns COG functional categories, gene ontology (GO) terms, and protein descriptions to the predicted gene models.
 
+Of 1429 proteins analysed, 1325 were functionally annotated. The number of proteins assigned to each COG category is displayed in the bar plot below.
+
+<img width="1132" height="902" alt="Rplot" src="https://github.com/user-attachments/assets/6c69fa1d-5fcc-4bd3-9468-112e71b782de" />
+
 # 5 Differential expression
 
 Expression levels were quantified to enable differential expression analysis. Differential expression analysis were then performed to identify genes related to heat stress.
