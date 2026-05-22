@@ -216,4 +216,9 @@ Displayed below is the principal component analysis (PCA) plot, which shows that
 
 <img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
 
+|Label|Gene ID|Description|Regulation|e-value|Cog Category|
+|-|-|-|-|-|-|
+|||||||
+|||||||
+
 
