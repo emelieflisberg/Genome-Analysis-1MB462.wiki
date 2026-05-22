@@ -217,7 +217,7 @@ Displayed below is the principal component analysis (PCA) plot, which shows that
 <img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
 
 |Label|Gene ID|Regulation|log2FoldChange|padj|Description|e-value|Cog Category|
-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|-|
    ||g1173| Downregulated|      -6.210716| 3.460524e-21||||
 ||   g1319 |  Upregulated |      3.700265| 1.801965e-20||||
   || g1403 |  Upregulated  |     4.301793| 2.169492e-20||||
