@@ -216,6 +216,11 @@ Displayed below is the principal component analysis (PCA) plot, which shows that
 
 <img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
 
+Shown below is the Volcano plot with the top 15 most significant genes marked.
+<img width="1620" height="902" alt="Rplot04" src="https://github.com/user-attachments/assets/fe2152f8-29d4-4e67-a114-aaea15c497ad" />
+
+An overview of the top 15 most significant genes with statistics, descriptions, and their corresponding labels in the Volcano plot, is given in the table below.
+
 |Label|Gene ID|Regulation|log2FoldChange|padj|e-value|Cog Category|Description|
 |-|-|-|-|-|-|-|-|
 |PA1|g1173| Downregulated|      -6.210716| 3.460524e-21|8.97e-42|O|Belongs to the peptidase A1 family|
