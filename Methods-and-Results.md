@@ -132,7 +132,7 @@ The software BUSCO was used to asses the completeness of the genome assembly, ev
 
 According to the summary of the results displayed in Table 4 below, 152 conserved genes, out of the 1614 BUSCO groups, were found in the genome assembly. The majority was single copy, while six of them were duplicated. 90.1% of the genes in the BUSCO groups were not found in the assembly, which is to be expected due to the assembled genome consisting of one single chromosome out of 14 in total.
 
-Table 4: Summary of the results of the BUSCO evaluation, showing the completeness of the genome assembly._
+_Table 4: Summary of the results of the BUSCO evaluation, showing the completeness of the genome assembly._
 |Metric|Value|percentage|
 |----|----|----|
 |Complete BUSCOs (C)|152|9.4%|
@@ -152,7 +152,7 @@ The first step was to, based on the genome assembly, create a database. The soft
 
 The number of masked base pairs and their corresponding proportion of the genome assembly can be read in Table 5 below.
 
-Table 5: Summary statistics of the masked base pairs._
+_Table 5: Summary statistics of the masked base pairs._
 |Category|Length occupied (bp)|Percentage of sequence|
 |---|---|---|
 |Retroelements|1,209,307|7.15 %|
@@ -173,7 +173,7 @@ The genome assembly of chromosome 3 was structurally and functionally annotated.
 
 The structural annotation was performed with the software Braker3, based on the mapped RNA-seq reads and the polished and masked genome assembly. The purpose of this is to predict gene models. A summary of the predicted genomic features is shown in Table 6 below.
 
-Table 6: Summary of genomic features predicted by Braker3._
+_Table 6: Summary of genomic features predicted by Braker3._
 |Feature|Count|
 |---|---|
 | gene | 1810 |
@@ -189,7 +189,7 @@ Functional annotation was performed using the software EggNOGmapper, which assig
 Of 1429 proteins analysed, 1325 were functionally annotated. The number of proteins assigned to each COG category is displayed in Figure 2.
 
 <img width="1337" height="451" alt="Rplot01" src="https://github.com/user-attachments/assets/158ef321-2670-41a2-865d-64f44e0f573f" />
-Figure 2: Bar plot displaying the number of proteins assigned to each COG category and their description._
+_Figure 2: Bar plot displaying the number of proteins assigned to each COG category and their description._
 
 # 5 Differential expression
 
@@ -201,7 +201,7 @@ To quantify expression levels, the software featureCounts was used. By assigning
 
 A summary report of the mapped to genes and the unassigned reads is given in Table 7. Approximately 1.4-1.6 million read pairs of each RNA seq sample were successfully assigned to annotated genes, and roughly 19-20 million read pairs were unassigned, which was expected since the RNA sequence data was mapped to a single chromosome instead of all 14.
 
-Table 7: Summary of assigned and unassigned read pairs._
+_Table 7: Summary of assigned and unassigned read pairs._
 |Control 1|Control 2|Control 3|Heat treated 1|Heat treated 2|Heat treated 3|
 |---|---|---|---|---|---|
 |Assigned|1584840|1,382,809|1,449,534|1,447,515|1,450,829|1,592,828|
@@ -226,7 +226,7 @@ The differential expression analysis was performed using the software DESeq2, wh
 Displayed below is the principal component analysis (PCA) plot (Figure 3), which shows that the expression pattern of control 1 differs to control 2 and 3, which are similar. All heat treated samples have a clear clustering.
 
 <img width="800" height="600" alt="PCA_plot" src="https://github.com/user-attachments/assets/310c4402-5da1-489e-8070-469cfe93d2f4" />
-Figure 3: PCA plot of expression patterns the heat treated samples and the controls._
+_Figure 3: PCA plot of expression patterns the heat treated samples and the controls._
 
 Shown below is the Volcano plot with the top 15 most significant genes marked (Figure 4). Labels are based on the annotation by EggNOGmapper, see table 8, and genes not annotated by EggNOGmapper are labeled with the gene ID given by featureCounts.
 
@@ -235,7 +235,7 @@ _Figure 4: Volcano plot displaying up and down regulated genes, with the top 15 
 
 An overview of the top 15 most significant genes with statistics, descriptions, and their corresponding labels in the Volcano plot, is given in Table 8.
 
-Table 8: Overview of the top 15 most significant genes with labels corresponding to the volcano plot._
+_Table 8: Overview of the top 15 most significant genes with labels corresponding to the volcano plot._
 |Label|Gene ID|Regulation|log2FoldChange|padj|e-value|Cog Category|Description|
 |-|-|-|-|-|-|-|-|
 |PA1|g1173| Downregulated|      -6.210716| 3.460524e-21|8.97e-42|O|Belongs to the peptidase A1 family|
