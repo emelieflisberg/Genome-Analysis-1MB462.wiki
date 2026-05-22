@@ -218,21 +218,21 @@ Displayed below is the principal component analysis (PCA) plot, which shows that
 
 |Label|Gene ID|Regulation|log2FoldChange|padj|e-value|Cog Category|Description|
 |-|-|-|-|-|-|-|-|
-||g1173| Downregulated|      -6.210716| 3.460524e-21|8.97e-42|O|Belongs to the peptidase A1 family|
-||   g1319 |  Upregulated |      3.700265| 1.801965e-20|8.97e-42|O|Belongs to the peptidase A1 family|
-|| g1403 |  Upregulated  |     4.301793| 2.169492e-20|1.92e-19|S|Hydroxyproline-rich glycoprotein family protein|
-||   g674| Downregulated   |   -3.750058| 9.595000e-19|0.0|F|nucleobase-ascorbate transporter|
-||   g170 |  Upregulated    |   5.456163| 1.783595e-18|2.77e-166|S|Integral membrane protein DUF92|
- ||    g69 |  Upregulated     |  2.357313| 5.414166e-15|2.43e-181|S|Vasohibin|
-||    g261 |  Unregulated      | 4.916664| 7.102100e-15|-|-|-|
-  ||  g764  | Upregulated |      4.407918| 1.001187e-13|0.0|O|Belongs to the heat shock protein 70 family|
- ||   g718   |Upregulated  |     4.432826| 2.970383e-13|-|-|-|
- ||  g1104| Downregulated   |   -2.727944| 3.440769e-13|3.14e-77|K|No apical meristem (NAM) protein|
- ||    g51 |Downregulated    |  -2.504694| 5.536240e-13|7.59e-190|S|Calmodulin-binding protein|
- ||   g420 |  Upregulated     |  3.618969| 5.536240e-13|0.0|O|Belongs to the chaperonin (HSP60) family|
- ||  g1085  | Upregulated      | 2.168940| 2.808572e-12|0.0|G|Belongs to the pyruvate kinase family|
- ||  g1103 |Downregulated   |   -3.978634| 5.414604e-12|-|-|-|
-  ||  g777 |  Upregulated    |   3.516437| 7.976520e-12|-|-|-|
+|PA1|g1173| Downregulated|      -6.210716| 3.460524e-21|8.97e-42|O|Belongs to the peptidase A1 family|
+|YGGT|   g1319 |  Upregulated |      3.700265| 1.801965e-20|6.98e-32|S|YGGT family|
+|HRGP| g1403 |  Upregulated  |     4.301793| 2.169492e-20|1.92e-19|S|Hydroxyproline-rich glycoprotein family protein|
+|NAT|   g674| Downregulated   |   -3.750058| 9.595000e-19|0.0|F|nucleobase-ascorbate transporter|
+|IMP DUF92|   g170 |  Upregulated    |   5.456163| 1.783595e-18|2.77e-166|S|Integral membrane protein DUF92|
+ |Vasohibin|    g69 |  Upregulated     |  2.357313| 5.414166e-15|2.43e-181|S|Vasohibin|
+|g261|    g261 |  Unregulated      | 4.916664| 7.102100e-15|-|-|-|
+  |HSP70|  g764  | Upregulated |      4.407918| 1.001187e-13|0.0|O|Belongs to the heat shock protein 70 family|
+ |g718|   g718   |Upregulated  |     4.432826| 2.970383e-13|-|-|-|
+ |NAM|  g1104| Downregulated   |   -2.727944| 3.440769e-13|3.14e-77|K|No apical meristem (NAM) protein|
+ |CBP|    g51 |Downregulated    |  -2.504694| 5.536240e-13|7.59e-190|S|Calmodulin-binding protein|
+ |HSP60|   g420 |  Upregulated     |  3.618969| 5.536240e-13|0.0|O|Belongs to the chaperonin (HSP60) family|
+ |PK|  g1085  | Upregulated      | 2.168940| 2.808572e-12|0.0|G|Belongs to the pyruvate kinase family|
+ |g1103|  g1103 |Downregulated   |   -3.978634| 5.414604e-12|-|-|-|
+  |g777|  g777 |  Upregulated    |   3.516437| 7.976520e-12|-|-|-|
 
 
 
