@@ -187,7 +187,28 @@ Expression levels were quantified to enable differential expression analysis. Di
 
 ## 5.1 Read counting
 
-To quantify expression levels, the software featureCounts was used
+To quantify expression levels, the software featureCounts was used. By assigning read pairs from the RNA sequence sample to the annotated genes, it created a count matrix containing information such as gene identifier, length, and number of assigned read pairs for each of the RNA samples.
+
+A summary report of the assigned reads (mapped to genes) and unassigned reads is given in the table below. Approximately 1.4-1.6 million read pairs of each RNA seq sample were successfully assigned to annotated genes, and roughly 19-20 million read pairs were unassigned, which was expected since the RNA sequence data was mapped to a single chromosome instead of all 14.
+
+|Control 1|Control 2|Control 3|Heat treated 1|Heat treated 2|Heat treated 3|
+|---|---|---|---|---|---|
+|Assigned|1584840|1,382,809|1,449,534|1,447,515|1,450,829|1,592,828|
+|Unassigned_Unmapped|18,996,145|19,488,185|20,280,721|1,9691,479|19,130,958|19,552,217|
+|Unassigned_Read_Type|0|0|0|0|	0|	0|
+|Unassigned_Singleton|	0|	0|	0|	0|	0|	0|
+|Unassigned_MappingQuality|	0|	0|	0|	0|	0|	0|
+|Unassigned_Chimera|	0|	0|	0|	0|	0|	0|
+|Unassigned_FragmentLength|	0|	0|	0|	0|	0|	0|
+|Unassigned_Duplicate|	0|	0|	0|	0|	0|	0|
+|Unassigned_MultiMapping|	457,604|	379,585|	406,263|	478,244|	405,147|	384,499|
+|Unassigned_Secondary|	0|	0|	0|	0|	0|	0|
+|Unassigned_NonSplit|	0|	0|	0|	0|	0|	0|
+|Unassigned_NoFeatures|	362,997|	417,595|	394,584|	378,292|	316,982|	4,078,387
+|Unassigned_Overlapping_Length|	0|	0|	0|	0|	0|	0|
+|Unassigned_Ambiguity|	13,256|	15,399|	15,774|	10,603|	8,566|	12,214|
+
+
 
 ## 5.2 Expression analysis
 
